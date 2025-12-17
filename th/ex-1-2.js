@@ -6,6 +6,24 @@
 */
 
 // Start coding here
+function countNumbers(numbers) {
+    let result = {
+        positive:0,
+        negative:0,
+        zero:0
+    };
+
+    for(let num of numbers) {
+        num > 0 
+        ? result.positive++
+        : num < 0
+        ? result.negative++
+        : result.zero++
+    }
+    
+    return result
+}
+
 
 const numbers1 = [3, -5, 0, 12, -7, 0, 8, 0, 1];
 console.log(countNumbers(numbers1)); // { positive: 4, negative: 2, zero: 3 }
